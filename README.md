@@ -37,7 +37,7 @@ times each:
 
 Tool results are scripted per scenario rather than coming from a live DMS.
 That's what lets the unhappy paths be forced on every run. The DMS itself is
-covered by its own 44 tests.
+covered by its own 51 tests.
 
 Scoring is **code first, LLM judge only where code can't see**:
 
@@ -296,7 +296,7 @@ docker run -d -p 5433:5432 -e POSTGRES_PASSWORD=pitline -e POSTGRES_DB=pitline p
 cd dms && python3 -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt
 python seed.py && uvicorn main:app --port 8001
-pytest                                   # 44 tests
+pytest                                   # 51 tests
 
 # Agent (separate terminal)
 cd agent && python3 -m venv .venv && source .venv/bin/activate
